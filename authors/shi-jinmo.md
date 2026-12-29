@@ -16,6 +16,7 @@
 | --- | --- | --- |
 | medpdf 网盘 PDF（医学全集 134MB/629页） | <http://www.medpdf.com/DiscuDetail/DiscuDetail/150898> | ✅ 网盘下载 |
 | medpdf 网盘 PDF（医案解读 47.9MB） | <http://www.medpdf.com/DiscuDetail/DiscuDetail/154619> | ✅ 网盘下载 |
+| 说明 | medpdf 网盘链 JS 加载（curl 裸 HTML 无 pan 链） | 需网页端点下载 |
 | 纸本 | 学苑/人卫 | 有售 |
 
 ## 轮转素材

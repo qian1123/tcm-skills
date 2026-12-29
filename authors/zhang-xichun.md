@@ -14,6 +14,10 @@
 | --- | --- | --- |
 | 超星（扫描版在线阅读） | <https://cxstar.com/Book/Detail?ruid=240bf9ec0063f4XXXX> | ✅ 免费读 |
 | 维基文库（全文校订） | <https://zh.wikisource.org/zh/醫學衷中參西錄> | ✅ 公有领域全文 |
+| 探书网夸克 PDF（656p 人卫 2024） | <https://www.teccses.org/31938/> → 夸克 <https://pan.quark.cn/s/792b9d07f1c4> | ✅ 转存下载 |
+| 探书网百度备用 | <https://pan.baidu.com/s/1VoRz_Ai-H6V3CPlla2Y3dg?pwd=8888> | ✅ 客户端排队中 |
+| 中医资源网 txt（整本） | <http://www.tcmdoc.cn/book/246.thtml> | ⚠ 下载需支付/登录 |
+| 民国名医著作精华 21 册（含处方学） | 百度 <https://pan.baidu.com/s/1Hj-Eo3AHo1xK_hXX0Q_fIw?pwd=1234> / 夸克 <https://pan.quark.cn/s/8d62d2c48ab4> | ✅ |
 | 纸本/旧书 | 人卫、学苑等排印本 | 当当/京东/孔夫子有售 |
 
 ## 轮转素材
