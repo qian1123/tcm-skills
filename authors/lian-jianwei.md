@@ -75,7 +75,7 @@
 ### B. 网盘 PDF（需转存）
 | 书 | 链接 |
 | --- | --- |
-| 中华当代名中医八十家经验方集萃（828 页） | 夸克：<https://pan.quark.cn/s/581a386c3b1b>；百度备：<https://pan.baidu.com/s/1XHxXWmT9qCg7taHZ20ayHg?pwd=8888>（探书网：<https://www.teccses.org/970221/>） |
+| 中华当代名中医八十家经验方集萃（828 页） | ✅ 已转存夸克盘（2026-12-29 21:20，「来自:分享」夹，138572061.pdf.zip 33MB）。源：夸克 <https://pan.quark.cn/s/581a386c3b1b>；百度备 <https://pan.baidu.com/s/1XHxXWmT9qCg7taHZ20ayHg?pwd=8888>（探书网 <https://www.teccses.org/970221/>） |
 | 连建伟金匮要略方论讲稿 PDF | 百度：<https://pan.baidu.com/s/1qjmOi5pAoMX1zc8Zd8eZDA?pwd=ypcw>（中医电子书公众号） |
 
 ### C. 纸本 / 旧书渠道
